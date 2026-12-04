@@ -1,7 +1,7 @@
 {
     "app-id": "org.gnome.Fractal",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "50",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "sdk-extensions": [
         "org.freedesktop.Sdk.Extension.rust-stable"
@@ -70,8 +70,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.gnome.org/GNOME/libshumate.git",
-                    "tag": "1.6.0",
-                    "commit": "b4ca104a0bad8682ad51540867a1783f7db47473"
+                    "tag": "1.7.0",
+                    "commit": "e345c805a0dfc46cdbff46cac287b0b60a386f36"
                 }
             ]
         },
@@ -85,8 +85,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.gnome.org/World/fractal.git",
-                    "tag": "14.3",
-                    "commit": "561b073e5362dc66278f23feadf235b4257be8bc"
+                    "tag": "15.beta",
+                    "commit": "0bacf6353a08b564c221c149a57b082c02144a93"
                 },
                 "fractal-cargo-sources.json",
                 {
