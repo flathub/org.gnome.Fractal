@@ -85,8 +85,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.gnome.org/World/fractal.git",
-                    "tag": "15.beta",
-                    "commit": "0bacf6353a08b564c221c149a57b082c02144a93"
+                    "tag": "15.beta.1",
+                    "commit": "5c76a1032b84dc323043467ff1a919e76b041df5"
                 },
                 "fractal-cargo-sources.json",
                 {
